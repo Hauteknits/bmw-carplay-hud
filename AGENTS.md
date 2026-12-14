@@ -30,7 +30,7 @@ iDrive misbehaving. Follow these rules exactly. The user is the operator; you as
     serial. Never put them, logs, VINs, MAC addresses or street names in an issue, pull request or chat that will
     be shared.
 11. **Scope:** only the CarPlay-to-HUD bridge in `main`. Features on `feature/*` branches are experimental
-    and not for use on a car.
+    and not for use on a car. The only exception to this rule is for the purposes of active development and testing by maintainers of this project. 
 
 ## How to run
 
